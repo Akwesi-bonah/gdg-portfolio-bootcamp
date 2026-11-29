@@ -87,6 +87,9 @@ initialize / assign, the DOM, events log, `if / else`, arrays and loops.
 ├── slides/
 │   ├── day-1-html-css-slides.pdf
 │   └── day-2-javascript-slides.pdf
+├── books/                     free reference books (see credits below)
+│   ├── html5-notes-for-professionals.pdf
+│   └── css-notes-for-professionals.pdf
 └── docs/                      screenshots for this README
 ```
 
@@ -126,6 +129,15 @@ You only need a browser and a code editor such as
 ---
 
 ## Learn more
+
+**Free books in this repository** (`books/` folder)
+- *HTML5 Notes for Professionals* (124 pages)
+- *CSS Notes for Professionals* (244 pages)
+
+These are unofficial free books from [GoalKicker.com](https://goalkicker.com/),
+compiled from Stack Overflow Documentation. Their text is released under
+Creative Commons BY-SA; full credits are at the end of each book. They are
+shared here unchanged, free, for learning.
 
 **Free courses with exercises**
 - [freeCodeCamp: Responsive Web Design (HTML and CSS)](https://www.freecodecamp.org/learn/2022/responsive-web-design/)
