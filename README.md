@@ -100,7 +100,7 @@ initialize / assign, the DOM, events log, `if / else`, arrays and loops.
 
 ```
 .
-├── index.html                 front door: opens the portfolio
+├── index.html                 home page linking everything (GitHub Pages)
 ├── portfolio/                 the website you build
 │   ├── index.html             the page (structure)
 │   ├── style.css              the look; every selector type is labelled
