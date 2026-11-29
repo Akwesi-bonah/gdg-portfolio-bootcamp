@@ -1,0 +1,160 @@
+/* =========================================================
+   learn-js.css: extra styles for the live demo page
+   (the main look comes from style.css)
+   ========================================================= */
+
+.demo p {
+  color: var(--grey);
+  margin-bottom: 16px;
+}
+
+.demo-box {
+  background-color: var(--white);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.demo-box label {
+  font-weight: bold;
+}
+
+.demo-box input {
+  padding: 12px;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.demo-output {
+  padding: 14px 16px;
+  border-radius: 8px;
+  background-color: var(--light);
+  font-family: "Courier New", monospace;
+  font-size: 16px;
+}
+
+.demo-output.good {
+  background-color: #e6f4ea;
+  color: #137333;
+}
+
+.demo-output.bad {
+  background-color: #fce8e6;
+  color: #c5221f;
+}
+
+.demo-buttons,
+.demo-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.demo-row input {
+  flex: 1;
+}
+
+.btn-light {
+  background-color: #e8eaed;
+  color: var(--dark);
+}
+
+.code-line {
+  background-color: #202124;
+  color: #8ab4f8;
+  padding: 14px 16px;
+  border-radius: 8px;
+  font-size: 15px;
+  white-space: pre-wrap;
+}
+
+/* Demo 3: the variable drawn as a box */
+.var-box {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.var-label {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.var-value {
+  min-width: 180px;
+  padding: 16px 24px;
+  border: 3px dashed #dadce0;
+  border-radius: 12px;
+  font-size: 22px;
+  text-align: center;
+  transition: all 0.3s;
+}
+
+.var-value.filled {
+  border-style: solid;
+  border-color: var(--primary);
+  background-color: #e8f0fe;
+}
+
+/* Demo 4: the card JavaScript changes */
+.dom-target {
+  border: 2px solid #dadce0;
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.3s;
+}
+
+.dom-target ul {
+  margin-top: 8px;
+  padding-left: 20px;
+}
+
+.dom-target.special {
+  background-color: #fef7e0;
+  border-color: #fbbc04;
+  transform: scale(1.02);
+}
+
+/* Demo 5: events */
+.event-zone {
+  border: 2px dashed var(--primary);
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.event-log {
+  list-style: none;
+  max-height: 180px;
+  overflow-y: auto;
+  font-family: "Courier New", monospace;
+  font-size: 15px;
+}
+
+.event-log li {
+  padding: 6px 10px;
+  border-bottom: 1px solid #f1f3f4;
+}
+
+/* Dark mode support (if the portfolio theme is dark) */
+body.dark .demo-box input {
+  background-color: #2d2e31;
+  color: #e8eaed;
+  border-color: #5f6368;
+}
+
+/* This page has no menu button, so keep its one link visible on phones */
+@media (max-width: 700px) {
+  .nav {
+    display: flex;
+    width: auto;
+    margin-top: 0;
+  }
+}

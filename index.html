@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<!-- 1. Tell the browser this is an HTML5 page -->
+<html lang="en">
+
+<head>
+  <!-- 2. Settings for the page (not shown on screen) -->
+  <meta charset="UTF-8">
+  <!-- Makes the page fit phone screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akwesi Bonah | Portfolio</title>
+
+  <!-- ============ CSS WAY 3: EXTERNAL FILE (the best way) ============
+       All the main styling lives in style.css. One file can style many pages. -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ============ CSS WAY 2: INTERNAL (a style block in the head) ============
+       Styles only THIS page. Fine for a small page-only tweak. -->
+  <style>
+    .highlight {
+      color: #4285f4;
+    }
+  </style>
+
+  <!-- ============ JAVASCRIPT (the behaviour) ============
+       "defer" means: download now, but run AFTER the HTML is ready,
+       so the script can find every element on the page. -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ================= HEADER + NAVIGATION ================= -->
+  <header class="header">
+    <a href="#home" class="logo">Akwesi<span>.</span></a>
+
+    <nav class="nav" id="nav">
+      <!-- Each link jumps to a section with the matching id -->
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#journey">Journey</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <!-- A link to the live JavaScript demo page -->
+      <a href="learn-js.html">See JS work</a>
+    </nav>
+
+    <!-- JS: buttons that JavaScript listens to (ids so JS can find them) -->
+    <div class="header-actions">
+      <button id="theme-toggle" class="icon-btn" aria-label="Switch dark mode">🌙</button>
+      <button id="menu-toggle" class="icon-btn menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <!-- ================= HERO (first thing people see) ================= -->
+  <section id="home" class="hero">
+    <!-- An image: src = where the file is, alt = what it shows (for screen readers) -->
+    <img src="images/akwesi.jpg" alt="Photo of Akwesi Bonah" class="avatar">
+    <h1>Hi, I'm <span class="highlight">Akwesi Bonah</span></h1>
+    <!-- JS changes the words inside this span every few seconds -->
+    <p class="subtitle">I am a <span id="role">Full Stack Developer</span> from Ghana</p>
+    <a href="#projects" class="btn">See my work</a>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="section">
+    <h2>About me</h2>
+    <p>
+      I am a Full Stack Developer and ALX Software Engineering graduate. I build
+      web platforms that solve everyday problems in Ghana, from finding a place
+      to rent to running a student hostel. I learn by doing, and I enjoy turning
+      ideas into clean, simple products that work well on phones and computers.
+    </p>
+  </section>
+
+  <!-- ================= SKILLS (unordered lists inside div groups) =================
+       <ul> = a list where order does not matter. Each item is an <li>.
+       <div> = a plain box we use to group things for styling. -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+
+    <div class="skill-groups">
+      <div class="skill-group">
+        <h3>Frontend</h3>
+        <ul class="skills">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>TypeScript</li>
+          <li>React</li>
+          <li>Next.js</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h3>Backend and Database</h3>
+        <ul class="skills">
+          <li>Python</li>
+          <li>Django</li>
+          <li>Node.js</li>
+          <li>PostgreSQL</li>
+          <li>MongoDB</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h3>Cloud and DevOps</h3>
+        <ul class="skills">
+          <li>Google Cloud</li>
+          <li>DigitalOcean</li>
+          <li>Docker</li>
+          <li>Git</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= JOURNEY (an ordered list) =================
+       <ol> = a list where order matters, so the browser numbers it 1, 2, 3.
+       We also use <h4> and <h5>: smaller headings inside a section. -->
+  <section id="journey" class="section">
+    <h2>My journey</h2>
+
+    <ol class="journey">
+      <li>
+        <h4>Started coding</h4>
+        <p>Fell in love with building things for the web, one HTML page at a time.</p>
+      </li>
+      <li>
+        <h4>ALX Software Engineering</h4>
+        <h5>Graduate</h5>
+        <p>Full stack software engineering programme.</p>
+      </li>
+      <li>
+        <h4>University of Helsinki</h4>
+        <h5>Data Analysis with Python</h5>
+        <p>Online course on analysing and visualising data.</p>
+      </li>
+      <li>
+        <h4>Building real products</h4>
+        <p>RENTBRiG, the 360° Virtual Tour and RooMates, used by real people in Ghana.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ================= PROJECTS (cards in a grid) ================= -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+
+    <!-- JS: the cards are now built by JavaScript from a list in script.js.
+         To add a project, add one item to the "projects" list there. -->
+    <div class="projects" id="project-list"></div>
+
+    <!-- HTML lesson version, kept for reference (JS builds these now):
+    <div class="projects">
+      <article class="card">
+        <img src="images/rentbrig.png" alt="RENTBRiG website" class="card-image">
+        <h3>RENTBRiG</h3>
+        <p>A rental platform for Ghana. Find houses, apartments and rooms, book a viewing and pay rent online.</p>
+        <a href="https://rentbrig.com" class="card-link" target="_blank">Visit site</a>
+      </article>
+
+      <article class="card">
+        <img src="images/rentals.png" alt="360 degree virtual tour of a rental" class="card-image">
+        <h3>360° Virtual Tour</h3>
+        <p>Walk through a home from your phone. 360° photos linked room to room, like being there.</p>
+        <a href="https://rentbrig.com" class="card-link" target="_blank">Try a tour</a>
+      </article>
+
+      <article class="card">
+        <img src="images/roomates.svg" alt="RooMates hostel app" class="card-image">
+        <h3>RooMates</h3>
+        <p>A hostel management system. Students book rooms, and hostel owners track bookings and payments.</p>
+        <a href="#" class="card-link">View project</a>
+      </article>
+    </div>
+    -->
+  </section>
+
+  <!-- ================= CONTACT (a simple form) ================= -->
+  <section id="contact" class="section">
+    <h2>Contact me</h2>
+
+    <!-- "novalidate" turns off the browser's own checks so OUR JavaScript checks the form -->
+    <form class="form" id="contact-form" novalidate>
+      <!-- "for" on the label matches the "id" on the input -->
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Your name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="you@example.com" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="4" placeholder="Say hello"></textarea>
+
+      <button type="submit" class="btn">Send message</button>
+
+      <!-- JS writes a success or error message here -->
+      <p id="form-message" class="form-message" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <!-- ============ CSS WAY 1: INLINE (style on one tag) ============
+         Only affects this one element. Quick, but hard to maintain. -->
+    <h5>Find me online</h5>
+    <p class="footer-links">
+      <a href="https://github.com/Akwesi-bonah" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/george-arhin-bonnah-5330b925a" target="_blank">LinkedIn</a>
+      <a href="https://twitter.com/AkwesiBona" target="_blank">Twitter</a>
+    </p>
+    <!-- JS fills in the current year inside <span id="year"> -->
+    <p>&copy; <span id="year">2026</span> <span style="color: #fbbc04; font-weight: bold;">Akwesi Bonah</span>. Built with HTML, CSS and JavaScript.</p>
+    <!-- <h6> is the smallest heading -->
+    <h6>Made live at the GDG bootcamp</h6>
+  </footer>
+
+  <!-- JS: shows up after you scroll down; takes you back to the top -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
+
+</body>
+
+</html>

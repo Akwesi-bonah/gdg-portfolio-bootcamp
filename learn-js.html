@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>See JavaScript Work | Akwesi Bonah</title>
+  <!-- Same look as the portfolio -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="learn-js.css">
+  <!-- The JavaScript for every demo on this page -->
+  <script src="learn-js.js" defer></script>
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">Akwesi<span>.</span></a>
+    <nav class="nav">
+      <a href="index.html">Back to portfolio</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>See <span class="highlight">JavaScript</span> work</h1>
+    <p class="subtitle">Every box below is live. Click, type, and watch the code run.
+      Open learn-js.js to read the code for each demo.</p>
+  </section>
+
+  <!-- ============ DEMO 1: VARIABLES AND DATA TYPES ============ -->
+  <section class="section demo">
+    <h2>1. Variables and data types</h2>
+    <p>Type any value. JavaScript stores it in a variable and tells you its type.</p>
+    <div class="demo-box">
+      <label for="type-input">Your value</label>
+      <input type="text" id="type-input" placeholder='Try: 25, hello, true, null'>
+      <div class="demo-output" id="type-output">Waiting for you to type...</div>
+    </div>
+  </section>
+
+  <!-- ============ DEMO 2: NAMING RULES ============ -->
+  <section class="section demo">
+    <h2>2. Is it a valid identifier?</h2>
+    <p>Type a variable name. JavaScript checks it against the naming rules.</p>
+    <div class="demo-box">
+      <label for="name-input">Variable name</label>
+      <input type="text" id="name-input" placeholder="Try: firstName, 2student, first-name, let">
+      <div class="demo-output" id="name-output">Type a name to check it.</div>
+    </div>
+  </section>
+
+  <!-- ============ DEMO 3: DECLARE, INITIALIZE, ASSIGN ============ -->
+  <section class="section demo">
+    <h2>3. Declare, initialize, assign</h2>
+    <p>Press the buttons in order and watch the box (the variable) change.</p>
+    <div class="demo-box">
+      <div class="var-box">
+        <span class="var-label">age</span>
+        <span class="var-value" id="var-value">does not exist yet</span>
+      </div>
+      <div class="demo-buttons">
+        <button class="btn" id="btn-declare">let age;</button>
+        <button class="btn" id="btn-init">age = 20;</button>
+        <button class="btn" id="btn-assign">age = age + 1;</button>
+        <button class="btn btn-light" id="btn-reset">Reset</button>
+      </div>
+      <div class="demo-output" id="var-output">Start with "let age;"</div>
+    </div>
+  </section>
+
+  <!-- ============ DEMO 4: THE DOM ============ -->
+  <section class="section demo">
+    <h2>4. The DOM: find it, change it</h2>
+    <p>Each button runs one line of JavaScript on the card below.</p>
+    <div class="demo-box">
+      <div class="dom-target" id="dom-card">
+        <h3 id="dom-title">Hello, GDG!</h3>
+        <ul id="dom-list">
+          <li>HTML</li>
+          <li>CSS</li>
+        </ul>
+      </div>
+      <div class="demo-buttons">
+        <button class="btn" data-action="text">Change text</button>
+        <button class="btn" data-action="color">Change colour</button>
+        <button class="btn" data-action="class">Toggle class</button>
+        <button class="btn" data-action="add">Add item</button>
+        <button class="btn" data-action="remove">Remove item</button>
+      </div>
+      <pre class="code-line" id="dom-code">// The line that ran will show here</pre>
+    </div>
+  </section>
+
+  <!-- ============ DEMO 5: EVENTS ============ -->
+  <section class="section demo">
+    <h2>5. Events: JavaScript is listening</h2>
+    <p>Click, type or hover in the box. Every event is written to the log.</p>
+    <div class="demo-box">
+      <div class="event-zone" id="event-zone" tabindex="0">
+        Click me, hover me, or type in the field
+        <input type="text" id="event-input" placeholder="Type here">
+      </div>
+      <ul class="event-log" id="event-log"></ul>
+    </div>
+  </section>
+
+  <!-- ============ DEMO 6: CONDITIONS (IF / ELSE) ============ -->
+  <section class="section demo">
+    <h2>6. Conditions: if / else</h2>
+    <p>Type an age. JavaScript decides which message to show.</p>
+    <div class="demo-box">
+      <label for="age-input">Age</label>
+      <input type="number" id="age-input" placeholder="e.g. 17">
+      <div class="demo-output" id="age-output">Type an age.</div>
+    </div>
+  </section>
+
+  <!-- ============ DEMO 7: ARRAYS AND LOOPS ============ -->
+  <section class="section demo">
+    <h2>7. Arrays and loops</h2>
+    <p>Add skills to an array. A loop turns the array into pills on the page.</p>
+    <div class="demo-box">
+      <div class="demo-row">
+        <input type="text" id="skill-input" placeholder="e.g. Firebase">
+        <button class="btn" id="skill-add">Add to array</button>
+      </div>
+      <pre class="code-line" id="array-code">const skills = [];</pre>
+      <ul class="skills" id="skill-pills"></ul>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> Akwesi Bonah. Made live at the GDG bootcamp.</p>
+  </footer>
+
+</body>
+
+</html>

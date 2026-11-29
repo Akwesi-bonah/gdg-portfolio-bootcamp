@@ -1,0 +1,447 @@
+/* =========================================================
+   STEP A: Colours we reuse everywhere (CSS variables)
+   Change a colour here and the whole site updates.
+   ========================================================= */
+:root {
+  --primary: #4285f4;   /* Google blue */
+  --dark: #202124;      /* text colour */
+  --light: #f8f9fa;     /* soft background */
+  --white: #ffffff;
+  --grey: #5f6368;
+}
+
+/* =========================================================
+   STEP B: A clean start
+   Remove the browser's default spacing and use one font.
+   ========================================================= */
+/* UNIVERSAL selector (*): picks every element */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* padding stays inside the width */
+}
+
+html {
+  scroll-behavior: smooth; /* nav links scroll smoothly */
+}
+
+/* ELEMENT selector: picks the <body> tag */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--dark);
+  background-color: var(--light);
+  line-height: 1.6;
+}
+
+/* =========================================================
+   STEP C: Header and navigation (Flexbox)
+   ========================================================= */
+.header {
+  display: flex;                  /* put items in a row */
+  justify-content: space-between; /* logo left, links right */
+  align-items: center;            /* centre them vertically */
+  padding: 20px 40px;
+  background-color: var(--white);
+  position: sticky;               /* header stays on top when scrolling */
+  top: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--dark);
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--primary);
+}
+
+/* DESCENDANT selector: only links inside .nav */
+.nav a {
+  margin-left: 24px;
+  color: var(--dark);
+  text-decoration: none;
+}
+
+/* PSEUDO-CLASS selector: a link while the mouse is over it */
+.nav a:hover {
+  color: var(--primary);
+}
+
+/* =========================================================
+   STEP D: Hero section
+   ========================================================= */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background-color: var(--white);
+}
+
+/* CLASS selector: the profile photo */
+.avatar {
+  width: 140px;
+  height: 140px;
+  display: block;           /* so margin auto can centre it */
+  margin: 0 auto 24px;      /* centre the photo */
+  border-radius: 50%;       /* square photo becomes a circle */
+  object-fit: cover;        /* fill the circle without stretching */
+  border: 4px solid var(--primary);
+}
+
+/* DESCENDANT selector: only the h1 inside .hero */
+.hero h1 {
+  font-size: 40px;
+}
+
+/* .highlight is NOT here on purpose: it lives in the <style> block in
+   index.html to show internal CSS. */
+
+.subtitle {
+  color: var(--grey);
+  margin: 10px 0 30px;
+}
+
+/* =========================================================
+   STEP E: Button (used in the hero and the form)
+   ========================================================= */
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background-color: var(--primary);
+  color: var(--white);
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+/* =========================================================
+   STEP F: Sections share the same spacing
+   ========================================================= */
+.section {
+  max-width: 900px;   /* content does not stretch too wide */
+  margin: 0 auto;     /* centre the section */
+  padding: 60px 20px;
+}
+
+.section h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+/* =========================================================
+   STEP G: Skills as little "pills" (Flexbox with wrap)
+   ========================================================= */
+.skills {
+  list-style: none;  /* remove the bullet points */
+  display: flex;
+  flex-wrap: wrap;   /* move to the next line when full */
+  gap: 12px;
+}
+
+.skills li {
+  background-color: var(--white);
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+/* Three skill groups side by side (Grid) */
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.skill-group h3 {
+  margin-bottom: 12px;
+}
+
+/* =========================================================
+   STEP G2: Journey (ordered list <ol>)
+   ========================================================= */
+.journey {
+  padding-left: 24px;          /* room for the numbers 1, 2, 3 */
+}
+
+.journey li {
+  margin-bottom: 20px;
+  padding-left: 8px;
+}
+
+.journey li::marker {          /* style the numbers themselves */
+  color: var(--primary);
+  font-weight: bold;
+}
+
+.journey h4 {
+  font-size: 20px;
+}
+
+.journey h5 {
+  font-size: 15px;
+  color: var(--primary);
+}
+
+.journey p {
+  color: var(--grey);
+}
+
+/* =========================================================
+   STEP H: Project cards (CSS Grid)
+   ========================================================= */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+  gap: 20px;
+}
+
+.card {
+  background-color: var(--white);
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Project screenshot at the top of each card */
+.card-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.card h3 {
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: var(--grey);
+  margin-bottom: 16px;
+}
+
+.card-link {
+  color: var(--primary);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* =========================================================
+   STEP I: Contact form
+   ========================================================= */
+.form {
+  display: flex;
+  flex-direction: column; /* stack the fields */
+  max-width: 500px;
+}
+
+.form label {
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+/* GROUP selector: the comma applies one rule to both */
+.form input,
+.form textarea {
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+.form input:focus,
+.form textarea:focus {
+  outline: 2px solid var(--primary); /* show which field is active */
+  border-color: var(--primary);
+}
+
+/* =========================================================
+   STEP J: Footer
+   ========================================================= */
+.footer {
+  text-align: center;
+  padding: 24px;
+  background-color: var(--dark);
+  color: var(--white);
+}
+
+.footer h5 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.footer-links {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: var(--white);
+  margin: 0 10px;
+}
+
+.footer-links a:hover {
+  color: var(--primary);
+}
+
+.footer h6 {
+  font-size: 12px;
+  font-weight: normal;
+  color: #9aa0a6;
+  margin-top: 8px;
+}
+
+/* =========================================================
+   STEP K: Make it work on phones (media query)
+   These rules only apply when the screen is 700px or smaller.
+   ========================================================= */
+@media (max-width: 700px) {
+  .header {
+    flex-direction: column; /* logo above the links */
+    padding: 16px 20px;
+  }
+
+  .nav {
+    margin-top: 10px;
+  }
+
+  .nav a {
+    margin: 0 10px;
+  }
+
+  .hero {
+    padding: 60px 20px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .projects,
+  .skill-groups {
+    grid-template-columns: 1fr; /* one per row */
+  }
+
+  .nav a {
+    margin: 0 6px;              /* five links fit on a phone */
+  }
+}
+
+/* =========================================================
+   JAVASCRIPT LESSON: styles that JavaScript switches on and off
+   ========================================================= */
+
+/* Buttons in the header (theme and menu) */
+.header-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.icon-btn {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #dadce0;
+  border-radius: 50%;
+  background-color: var(--white);
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.menu-btn {
+  display: none; /* only shown on phones (see the media query below) */
+}
+
+/* Form message written by JS */
+.form-message {
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.form-message.error {
+  color: #d93025;
+}
+
+.form-message.success {
+  color: #188038;
+}
+
+/* Back-to-top button: hidden until JS adds the "show" class */
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--primary);
+  color: var(--white);
+  font-size: 22px;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;   /* cannot be clicked while hidden */
+  transition: opacity 0.3s;
+}
+
+.back-to-top.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Dark mode: JS adds class="dark" to <body>, and we just swap the colours */
+body.dark {
+  --dark: #e8eaed;
+  --light: #202124;
+  --white: #2d2e31;
+  --grey: #bdc1c6;
+}
+
+body.dark .footer {
+  background-color: #171717;
+}
+
+body.dark .form input,
+body.dark .form textarea {
+  background-color: #2d2e31;
+  color: #e8eaed;
+  border-color: #5f6368;
+}
+
+/* Phone menu: hidden until JS adds the "open" class */
+@media (max-width: 700px) {
+  .menu-btn {
+    display: inline-block;
+  }
+
+  .header {
+    flex-direction: row;          /* logo and buttons on one line */
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .nav {
+    display: none;                /* hidden by default on phones */
+    width: 100%;
+    order: 3;                     /* goes under the logo and buttons */
+    flex-direction: column;
+    margin-top: 12px;
+  }
+
+  .nav.open {
+    display: flex;                /* shown when JS adds "open" */
+  }
+
+  .nav a {
+    margin: 8px 0;
+  }
+}
