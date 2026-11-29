@@ -14,18 +14,49 @@ A beginner-friendly personal portfolio, built live at the **GDG bootcamp** by
 
 ## What you will learn
 
-### Day 1: HTML and CSS
-- What HTML is, and the anatomy of a tag
-- The structure of a web page: `header`, `nav`, hero, `section`, `footer`
-- Essential tags: `h1` to `h6`, `p`, `a`, `img`, `ul`, `ol`, `li`, `div`,
-  `section`, `button`, forms
-- `div` or `section`: when to use which
-- The three ways to add CSS: inline, internal and an external file
-- Selectors from scratch: element, class, id, group, descendant, pseudo-class
-- Which rule wins (specificity), the box model
-- Layout with Flexbox and Grid, and making it work on phones with a media query
+### Day 1: HTML and CSS (78 slides)
 
-### Day 2: JavaScript
+**HTML**
+- What HTML is, the anatomy of a tag, and the page skeleton
+- Everything inside `<head>`: doctype, `charset`, `viewport`, description,
+  title, favicon
+- Headings, paragraphs and text formatting: `strong`, `em`, `mark`, `small`,
+  `sub`, `sup`, `blockquote`, `code`, `pre`
+- Links in depth: absolute and relative paths, `#id` jumps, new tabs,
+  `mailto:`, `tel:`, downloads
+- Images in depth: `alt`, width and height, `figure` and `figcaption`,
+  JPG, PNG, SVG and WebP
+- Lists and tables (`thead`, `tbody`, `th`, `colspan`, `caption`)
+- Comments, character entities (`&copy;`, `&lt;`, `&nbsp;`), `class`, `id`
+  and `data-*` attributes, global attributes, void elements
+- `<video>`, `<audio>` and `<iframe>` (YouTube and Google Maps)
+- Forms in depth: how a form sends data, 12 input types, radio, checkbox,
+  `select`, `textarea`, `label`
+- Page structure: `header`, `nav`, `main`, `section`, `article`, `aside`,
+  `footer`; `div` or `section`
+- Accessibility: alt text, labels, heading order, ARIA labels, contrast
+
+**CSS**
+- The three ways to add CSS, the parts of a rule, comments
+- Selectors: element, class, id, group, descendant, attribute, position
+  (`:nth-child`, `:not`), states (`:hover`, `:focus`, `:checked`),
+  pseudo-elements (`::before`, `::after`)
+- The cascade: specificity scores, inheritance, `!important`, variables
+- Colours (names, hex, rgb, hsl, transparency) and units (px, %, em, rem,
+  vw, vh)
+- Typography and Google Fonts, text and list styles, backgrounds and gradients
+- The box model: margin and padding shorthand, borders, rounded corners,
+  outlines, `box-sizing`
+- `display`, `position` (relative, absolute, fixed, sticky), `z-index`,
+  `overflow`, `object-fit`, four ways to centre
+- Flexbox and Grid in depth, including responsive cards without media queries
+- Transitions, 2D transforms, keyframe animations, shadows, opacity and filters
+- Mobile-first media queries, resets, browser support and performance
+
+Topics from the books that are too advanced for day one (floats, 3D
+transforms, canvas and others) are left to the books in `books/`.
+
+### Day 2: JavaScript (40 slides)
 - Introduction to programming: algorithms, how computers run code, languages
 - What JavaScript is (and why it is not Java)
 - Statements and comments
@@ -85,8 +116,8 @@ initialize / assign, the DOM, events log, `if / else`, arrays and loops.
 │   ├── day-1-html-css.md      live-coding guide: HTML and CSS
 │   └── day-2-javascript.md    live-coding guide: JavaScript and the DOM
 ├── slides/
-│   ├── day-1-html-css-slides.pdf
-│   └── day-2-javascript-slides.pdf
+│   ├── day-1-html-css-slides.pdf     78 slides
+│   └── day-2-javascript-slides.pdf   40 slides
 ├── books/                     free reference books (see credits below)
 │   ├── html5-notes-for-professionals.pdf
 │   └── css-notes-for-professionals.pdf
