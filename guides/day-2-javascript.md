@@ -13,7 +13,7 @@ JavaScript = what it **does**.
 ---
 
 ## Part A: Programming fundamentals (about 35 min, slides 3 to 13)
-Use the console and `fundamentals.js` (sections 1 to 5) for live demos.
+Use the console and `practice/fundamentals.js` (sections 1 to 5) for live demos.
 1. **What is programming:** instructions; input, process, output.
 2. **What is JavaScript:** the language of the web (1995), runs in every
    browser, also on servers (Node.js). **Not the same as Java.**
@@ -33,7 +33,7 @@ Use the console and `fundamentals.js` (sections 1 to 5) for live demos.
 
 ## Part B: The DOM (about 30 min, slides 17 to 26)
 Source: MDN Web Docs, "Document Object Model (DOM)". Demo every line in the
-console on the portfolio (section 6 of `fundamentals.js`).
+console on the portfolio (section 6 of `practice/fundamentals.js`).
 1. **What the DOM is:** the browser's model of the page as a tree of objects;
    JS changes the tree and the page redraws (the HTML file does not change).
 2. **The tree:** document, html, head, body; parents, children, siblings.
@@ -130,3 +130,12 @@ yearSpan.textContent = new Date().getFullYear();
 5. Add a project filter: buttons that show only "Web" or "Mobile" projects.
 
 **Timing:** about 90 to 100 minutes plus challenges.
+
+## Keep learning (free)
+- freeCodeCamp, Responsive Web Design: https://www.freecodecamp.org/learn/2022/responsive-web-design/
+- freeCodeCamp, JavaScript Algorithms and Data Structures: https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/
+- W3Schools HTML: https://www.w3schools.com/html/
+- W3Schools CSS: https://www.w3schools.com/css/
+- W3Schools JavaScript: https://www.w3schools.com/js/
+- W3Schools JavaScript HTML DOM: https://www.w3schools.com/js/js_htmldom.asp
+- MDN Web Docs (reference): https://developer.mozilla.org/

@@ -55,8 +55,8 @@ A beginner-friendly personal portfolio, built live at the **GDG bootcamp** by
 
 ## See JavaScript work
 
-`learn-js.html` is a page of live demos. Type, click and watch the code run,
-then open `learn-js.js` to read it.
+`learn-js/index.html` is a page of live demos. Type, click and watch the code
+run, then open `learn-js/learn-js.js` to read it.
 
 ![Live JavaScript demos](docs/learn-js.png)
 
@@ -69,19 +69,25 @@ initialize / assign, the DOM, events log, `if / else`, arrays and loops.
 
 ```
 .
-├── index.html            the portfolio page (structure)
-├── style.css             the look; every selector type is labelled
-├── script.js             Day 2: the eight JavaScript features
-├── learn-js.html         live JavaScript demos
-├── learn-js.js           the code behind every demo
-├── learn-js.css          extra styles for the demo page
-├── fundamentals.js       console practice: names, variables, types, DOM
-├── STEPS.md              Day 1 live-coding guide (HTML and CSS)
-├── STEPS-JS.md           Day 2 live-coding guide (JavaScript and the DOM)
-├── GDG-HTML-CSS-Portfolio-Slides.pdf
-├── GDG-JavaScript-Slides.pdf
-├── images/               profile photo and project pictures
-└── docs/                 screenshots for this README
+├── index.html                 front door: opens the portfolio
+├── portfolio/                 the website you build
+│   ├── index.html             the page (structure)
+│   ├── style.css              the look; every selector type is labelled
+│   ├── script.js              Day 2: the eight JavaScript features
+│   └── images/                profile photo and project pictures
+├── learn-js/                  see JavaScript work
+│   ├── index.html             the live demo page
+│   ├── learn-js.js            the code behind every demo
+│   └── learn-js.css           extra styles for the demo page
+├── practice/
+│   └── fundamentals.js        console practice: names, variables, types, DOM
+├── guides/
+│   ├── day-1-html-css.md      live-coding guide: HTML and CSS
+│   └── day-2-javascript.md    live-coding guide: JavaScript and the DOM
+├── slides/
+│   ├── day-1-html-css-slides.pdf
+│   └── day-2-javascript-slides.pdf
+└── docs/                      screenshots for this README
 ```
 
 ---
@@ -89,9 +95,11 @@ initialize / assign, the DOM, events log, `if / else`, arrays and loops.
 ## Run it
 
 1. Click **Code**, then **Download ZIP** (or `git clone` this repository).
-2. Open the folder and double-click `index.html`.
+2. Open the `portfolio` folder and double-click `index.html`.
 3. Press **F12** and open the **Console** tab to see JavaScript at work.
-4. Open `learn-js.html` (or the **See JS work** link in the menu) for the demos.
+4. Open `learn-js/index.html` (or the **See JS work** link in the menu) for
+   the demos.
+5. Teaching? Follow `guides/` with the PDFs in `slides/`.
 
 You only need a browser and a code editor such as
 [VS Code](https://code.visualstudio.com/).
@@ -100,10 +108,12 @@ You only need a browser and a code editor such as
 
 ## Make it yours
 
-- Put your name, photo, skills and journey in `index.html`.
-- Change the main colour in one line: `--primary` at the top of `style.css`.
-- Add a project by adding one object to the `projects` list in `script.js`.
-- Try the challenges at the end of `STEPS.md` and `STEPS-JS.md`.
+- Put your name, photo, skills and journey in `portfolio/index.html`.
+- Change the main colour in one line: `--primary` at the top of
+  `portfolio/style.css`.
+- Add a project by adding one object to the `projects` list in
+  `portfolio/script.js`.
+- Try the challenges at the end of each guide in `guides/`.
 
 ## Publish it free with GitHub Pages
 
@@ -117,6 +127,15 @@ You only need a browser and a code editor such as
 
 ## Learn more
 
+**Free courses with exercises**
+- [freeCodeCamp: Responsive Web Design (HTML and CSS)](https://www.freecodecamp.org/learn/2022/responsive-web-design/)
+- [freeCodeCamp: JavaScript Algorithms and Data Structures](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/)
+- [W3Schools: HTML Tutorial](https://www.w3schools.com/html/)
+- [W3Schools: CSS Tutorial](https://www.w3schools.com/css/)
+- [W3Schools: JavaScript Tutorial](https://www.w3schools.com/js/)
+- [W3Schools: JavaScript HTML DOM](https://www.w3schools.com/js/js_htmldom.asp)
+
+**Reference (look things up)**
 - [MDN Web Docs: HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
 - [MDN Web Docs: CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 - [MDN Web Docs: JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)

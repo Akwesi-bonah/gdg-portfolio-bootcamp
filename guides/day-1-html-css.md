@@ -118,3 +118,12 @@ Open DevTools (F12), turn on the phone view, then add the `@media` block.
 ## Publish it free (optional, 5 min)
 Push the folder to GitHub, then Settings, Pages, Deploy from branch `main`.
 The site goes live at `https://<username>.github.io/<repo>/`.
+
+## Keep learning (free)
+- freeCodeCamp, Responsive Web Design: https://www.freecodecamp.org/learn/2022/responsive-web-design/
+- freeCodeCamp, JavaScript Algorithms and Data Structures: https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/
+- W3Schools HTML: https://www.w3schools.com/html/
+- W3Schools CSS: https://www.w3schools.com/css/
+- W3Schools JavaScript: https://www.w3schools.com/js/
+- W3Schools JavaScript HTML DOM: https://www.w3schools.com/js/js_htmldom.asp
+- MDN Web Docs (reference): https://developer.mozilla.org/

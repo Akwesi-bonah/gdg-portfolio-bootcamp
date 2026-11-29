@@ -1,5 +1,5 @@
 /* =========================================================
-   learn-js.js: the code behind every live demo on learn-js.html
+   learn-js.js: the code behind every live demo on learn-js/index.html
    Read one demo at a time, then try it on the page.
    ========================================================= */
 
